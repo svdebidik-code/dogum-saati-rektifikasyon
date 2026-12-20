@@ -1,0 +1,4 @@
+streamlit
+pyswisseph
+timezonefinder
+pytz
